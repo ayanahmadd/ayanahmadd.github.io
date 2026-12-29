@@ -50,6 +50,109 @@ a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #77a8f2;o
 
 #vex .mechanism-frame img{object-fit:contain}#vex .mechanism-frame img.portrait-crop{object-fit:cover}
 
+
+/* Readable, source-linked AUV code excerpts */
+.auv-code-section{border-top:1px solid var(--line);padding-top:25px;margin:30px 0 25px;scroll-margin-top:96px}
+.study-content .auv-code-section>h4{font-size:23px;margin-bottom:10px}
+.auv-code-section>p{margin-bottom:16px}
+.auv-example{margin:0 0 28px}
+.auv-example h5{font-size:17px;font-weight:700;letter-spacing:-.015em;margin:0 0 5px}
+.study-content .auv-example p{font-size:15px;line-height:1.65;margin-bottom:12px}
+.auv-code{border:1px solid #2e3d4c;background:#172330;border-radius:6px;overflow:hidden;max-width:100%}
+.auv-code figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:#212f40;color:#e1e8f0;font-family:var(--sans);font-size:12px;font-weight:650}
+.auv-code figcaption a{color:#a9ceff;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.auv-lines{color:#abb9c8;font-weight:400}
+.auv-code pre{font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;overflow:auto;max-width:100%;margin:0;padding:14px 16px;color:#f8f8f2;white-space:pre;tab-size:4}
+.auv-code pre:focus-visible{outline:2px solid #9fcaff;outline-offset:-3px}
+.auv-commit{display:inline-block;margin-top:7px;font-size:12px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.auv-repo{margin:0 0 4px}
+@media(max-width:500px){.auv-code figcaption{padding:9px 10px;font-size:11px}.auv-code pre{padding:12px;font-size:12px}.auv-lines{display:none}}
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.auv-code pre .hll { background-color: #49483e }
+.auv-code pre { background: #272822; color: #F8F8F2 }
+.auv-code pre .c { color: #959077 } /* Comment */
+.auv-code pre .err { color: #ED007E; background-color: #1E0010 } /* Error */
+.auv-code pre .esc { color: #F8F8F2 } /* Escape */
+.auv-code pre .g { color: #F8F8F2 } /* Generic */
+.auv-code pre .k { color: #66D9EF } /* Keyword */
+.auv-code pre .l { color: #AE81FF } /* Literal */
+.auv-code pre .n { color: #F8F8F2 } /* Name */
+.auv-code pre .o { color: #FF4689 } /* Operator */
+.auv-code pre .x { color: #F8F8F2 } /* Other */
+.auv-code pre .p { color: #F8F8F2 } /* Punctuation */
+.auv-code pre .ch { color: #959077 } /* Comment.Hashbang */
+.auv-code pre .cm { color: #959077 } /* Comment.Multiline */
+.auv-code pre .cp { color: #959077 } /* Comment.Preproc */
+.auv-code pre .cpf { color: #959077 } /* Comment.PreprocFile */
+.auv-code pre .c1 { color: #959077 } /* Comment.Single */
+.auv-code pre .cs { color: #959077 } /* Comment.Special */
+.auv-code pre .gd { color: #FF4689 } /* Generic.Deleted */
+.auv-code pre .ge { color: #F8F8F2; font-style: italic } /* Generic.Emph */
+.auv-code pre .ges { color: #F8F8F2; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.auv-code pre .gr { color: #FF4689 } /* Generic.Error */
+.auv-code pre .gh { color: #F8F8F2 } /* Generic.Heading */
+.auv-code pre .gi { color: #A6E22E } /* Generic.Inserted */
+.auv-code pre .go { color: #66D9EF } /* Generic.Output */
+.auv-code pre .gp { color: #FF4689; font-weight: bold } /* Generic.Prompt */
+.auv-code pre .gs { color: #F8F8F2; font-weight: bold } /* Generic.Strong */
+.auv-code pre .gu { color: #959077 } /* Generic.Subheading */
+.auv-code pre .gt { color: #66D9EF } /* Generic.Traceback */
+.auv-code pre .kc { color: #66D9EF } /* Keyword.Constant */
+.auv-code pre .kd { color: #66D9EF } /* Keyword.Declaration */
+.auv-code pre .kn { color: #FF4689 } /* Keyword.Namespace */
+.auv-code pre .kp { color: #66D9EF } /* Keyword.Pseudo */
+.auv-code pre .kr { color: #66D9EF } /* Keyword.Reserved */
+.auv-code pre .kt { color: #66D9EF } /* Keyword.Type */
+.auv-code pre .ld { color: #E6DB74 } /* Literal.Date */
+.auv-code pre .m { color: #AE81FF } /* Literal.Number */
+.auv-code pre .s { color: #E6DB74 } /* Literal.String */
+.auv-code pre .na { color: #A6E22E } /* Name.Attribute */
+.auv-code pre .nb { color: #A6E22E } /* Name.Builtin */
+.auv-code pre .nc { color: #A6E22E } /* Name.Class */
+.auv-code pre .no { color: #66D9EF } /* Name.Constant */
+.auv-code pre .nd { color: #A6E22E } /* Name.Decorator */
+.auv-code pre .ni { color: #F8F8F2 } /* Name.Entity */
+.auv-code pre .ne { color: #A6E22E } /* Name.Exception */
+.auv-code pre .nf { color: #A6E22E } /* Name.Function */
+.auv-code pre .nl { color: #F8F8F2 } /* Name.Label */
+.auv-code pre .nn { color: #F8F8F2 } /* Name.Namespace */
+.auv-code pre .nx { color: #A6E22E } /* Name.Other */
+.auv-code pre .py { color: #F8F8F2 } /* Name.Property */
+.auv-code pre .nt { color: #FF4689 } /* Name.Tag */
+.auv-code pre .nv { color: #F8F8F2 } /* Name.Variable */
+.auv-code pre .ow { color: #FF4689 } /* Operator.Word */
+.auv-code pre .pm { color: #F8F8F2 } /* Punctuation.Marker */
+.auv-code pre .w { color: #F8F8F2 } /* Text.Whitespace */
+.auv-code pre .mb { color: #AE81FF } /* Literal.Number.Bin */
+.auv-code pre .mf { color: #AE81FF } /* Literal.Number.Float */
+.auv-code pre .mh { color: #AE81FF } /* Literal.Number.Hex */
+.auv-code pre .mi { color: #AE81FF } /* Literal.Number.Integer */
+.auv-code pre .mo { color: #AE81FF } /* Literal.Number.Oct */
+.auv-code pre .sa { color: #E6DB74 } /* Literal.String.Affix */
+.auv-code pre .sb { color: #E6DB74 } /* Literal.String.Backtick */
+.auv-code pre .sc { color: #E6DB74 } /* Literal.String.Char */
+.auv-code pre .dl { color: #E6DB74 } /* Literal.String.Delimiter */
+.auv-code pre .sd { color: #E6DB74 } /* Literal.String.Doc */
+.auv-code pre .s2 { color: #E6DB74 } /* Literal.String.Double */
+.auv-code pre .se { color: #AE81FF } /* Literal.String.Escape */
+.auv-code pre .sh { color: #E6DB74 } /* Literal.String.Heredoc */
+.auv-code pre .si { color: #E6DB74 } /* Literal.String.Interpol */
+.auv-code pre .sx { color: #E6DB74 } /* Literal.String.Other */
+.auv-code pre .sr { color: #E6DB74 } /* Literal.String.Regex */
+.auv-code pre .s1 { color: #E6DB74 } /* Literal.String.Single */
+.auv-code pre .ss { color: #E6DB74 } /* Literal.String.Symbol */
+.auv-code pre .bp { color: #A6E22E } /* Name.Builtin.Pseudo */
+.auv-code pre .fm { color: #A6E22E } /* Name.Function.Magic */
+.auv-code pre .vc { color: #F8F8F2 } /* Name.Variable.Class */
+.auv-code pre .vg { color: #F8F8F2 } /* Name.Variable.Global */
+.auv-code pre .vi { color: #F8F8F2 } /* Name.Variable.Instance */
+.auv-code pre .vm { color: #F8F8F2 } /* Name.Variable.Magic */
+.auv-code pre .il { color: #AE81FF } /* Literal.Number.Integer.Long */
+.auv-code pre .c,.auv-code pre .c1,.auv-code pre .cm{color:#a7b5c6}
 </style>
 <meta name="theme-color" content="#151a1f">
 </head>
@@ -221,7 +324,89 @@ a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #77a8f2;o
       </article>
       <article class="study" id="bwsi">
         <div class="study-sidebar"><div class="project-meta">MIT Beaver Works Summer Institute · 2025</div><h3>Autonomous underwater vehicle</h3><p>A team-based robotics challenge.</p></div>
-        <div class="study-content"><h4>My role</h4><p>I worked on autonomous underwater robotics with ROS 2 and ArduSub, including YOLO-based perception and PID-based depth and heading control. I collaborated with the team to integrate perception, motion control and navigation on physical hardware.</p><h4>Outcome</h4><p>Our team tested and iterated on the underwater vehicle and placed third in the final AUV challenge.</p><div class="chips"><span>Python</span><span>ROS 2</span><span>ArduSub</span><span>PID</span><span>YOLO</span></div></div>
+        <div class="study-content"><h4>My role</h4><p>I contributed ROS 2 perception and control software for a BlueROV2 running ArduSub, including AprilTag pose estimation, PID lane following, pressure-to-depth conversion, depth control, and tag-based mission logic. I worked with the team to integrate perception, motion control, and navigation on physical hardware.</p><h4>Outcome</h4><p>Our team tested and iterated on the underwater vehicle and placed third in the final AUV challenge.</p>
+      <section id="auv-code" class="auv-code-section" aria-labelledby="auv-code-heading">
+        <h4 id="auv-code-heading">Selected code contributions</h4>
+        <p>Excerpts from our team's BlueROV2 ROS 2 repository, with links to the source and commits documenting my contributions.</p>
+        <div class="flow-panel auv-flow"><div><b>Perception</b><span>Camera + AprilTags</span></div><span class="flow-sep"></span><div><b>Control</b><span>PID feedback</span></div><span class="flow-sep"></span><div><b>Actuation</b><span>MAVROS commands</span></div></div>
+        
+      <section class="auv-example">
+        <h5>AprilTag pose estimation</h5>
+        <p>Convert each ROS 2 camera frame to grayscale and estimate the 3D translation of each detected tag using its known physical size and camera intrinsics. The tag ID and translation vector are packed into an array for downstream navigation.</p>
+        <figure class="auv-code">
+          <figcaption><span>ReadAprilTags.py <span class="auv-lines">· L53–72</span></span><a href="https://github.com/ayanahmadd/AUVC_stuff/blob/c17612ba2b287d585f75a3d4a1c7a9ab53b823ce/bluerov2_bluecv/bluerov2_bluecv/ReadAprilTags.py#L53-L72" target="_blank" rel="noopener noreferrer">View source ↗</a></figcaption>
+          <pre tabindex="0" aria-label="AprilTag pose estimation Python code"><code><span class="k">def</span><span class="w"> </span><span class="nf">image_cb</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">msg</span><span class="p">:</span> <span class="n">Image</span><span class="p">):</span>
+    <span class="c1"># convert ROS Image → OpenCV BGR</span>
+    <span class="n">img</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">bridge</span><span class="o">.</span><span class="n">imgmsg_to_cv2</span><span class="p">(</span><span class="n">msg</span><span class="p">,</span> <span class="n">desired_encoding</span><span class="o">=</span><span class="s1">'bgr8'</span><span class="p">)</span>
+    <span class="n">gray</span> <span class="o">=</span> <span class="n">cv2</span><span class="o">.</span><span class="n">cvtColor</span><span class="p">(</span><span class="n">img</span><span class="p">,</span> <span class="n">cv2</span><span class="o">.</span><span class="n">COLOR_BGR2GRAY</span><span class="p">)</span>
+
+    <span class="c1"># detect tags</span>
+    <span class="n">tags</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">detector</span><span class="o">.</span><span class="n">detect</span><span class="p">(</span>
+        <span class="n">gray</span><span class="p">,</span>
+        <span class="n">estimate_tag_pose</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="n">camera_params</span><span class="o">=</span><span class="n">CAMERA_PARAMS</span><span class="p">,</span>
+        <span class="n">tag_size</span><span class="o">=</span><span class="n">TAG_SIZE_METERS</span>
+    <span class="p">)</span>
+
+    <span class="c1"># build detection array</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">tag</span> <span class="ow">in</span> <span class="n">tags</span><span class="p">:</span>
+        <span class="n">tid</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">tag</span><span class="o">.</span><span class="n">tag_id</span><span class="p">)</span>
+        <span class="n">tvec</span> <span class="o">=</span> <span class="n">tag</span><span class="o">.</span><span class="n">pose_t</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>  <span class="c1"># [x, y, z]</span>
+        <span class="n">dist</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">tvec</span><span class="p">))</span>
+        <span class="n">data</span> <span class="o">+=</span> <span class="p">[</span><span class="n">tid</span><span class="p">,</span> <span class="n">tvec</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">tvec</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">tvec</span><span class="p">[</span><span class="mi">2</span><span class="p">]]</span></code></pre>
+        </figure>
+        <a class="auv-commit" href="https://github.com/ayanahmadd/AUVC_stuff/commit/1a165949842173b27ed4f21de0076503ce006558" target="_blank" rel="noopener noreferrer">My contribution: commit 1a16594 ↗</a>
+      </section>
+      <section class="auv-example">
+        <h5>PID lane following</h5>
+        <p>Use lateral and yaw PID controllers to center and align the vehicle before allowing forward motion. The original controller normalizes cross-track error to image width and limits commands before publishing a MAVROS ManualControl message.</p>
+        <figure class="auv-code">
+          <figcaption><span>PID_lane_following.py <span class="auv-lines">· L89–106</span></span><a href="https://github.com/ayanahmadd/AUVC_stuff/blob/c17612ba2b287d585f75a3d4a1c7a9ab53b823ce/bluerov2_controllers/bluerov2_controllers/PID_lane_following.py#L89-L106" target="_blank" rel="noopener noreferrer">View source ↗</a></figcaption>
+          <pre tabindex="0" aria-label="PID lane following Python code"><code><span class="n">y_cmd</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">lat_pid</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_latest_offset</span><span class="p">)</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">centered</span> <span class="k">else</span> <span class="mf">0.0</span>
+<span class="n">r_cmd</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">yaw_pid</span><span class="o">.</span><span class="n">compute</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_latest_slope</span><span class="p">)</span>  <span class="k">if</span> <span class="n">centered</span> <span class="k">else</span> <span class="mf">0.0</span>
+<span class="n">x_cmd</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">forward_speed</span> <span class="k">if</span> <span class="p">(</span><span class="n">centered</span> <span class="ow">and</span> <span class="n">aligned</span><span class="p">)</span> <span class="k">else</span> <span class="mf">0.0</span>
+
+<span class="c1"># clamp everything</span>
+<span class="n">x_cmd</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">x_cmd</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)</span>
+<span class="n">y_cmd</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">y_cmd</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)</span>
+<span class="n">r_cmd</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="nb">min</span><span class="p">(</span><span class="n">r_cmd</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)</span>
+
+
+<span class="c1"># publish ManualControl</span>
+<span class="n">mc</span> <span class="o">=</span> <span class="n">ManualControl</span><span class="p">()</span>
+<span class="n">mc</span><span class="o">.</span><span class="n">header</span><span class="o">.</span><span class="n">stamp</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_clock</span><span class="p">()</span><span class="o">.</span><span class="n">now</span><span class="p">()</span><span class="o">.</span><span class="n">to_msg</span><span class="p">()</span>
+<span class="n">mc</span><span class="o">.</span><span class="n">x</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">x_cmd</span><span class="p">)</span>
+<span class="n">mc</span><span class="o">.</span><span class="n">y</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">y_cmd</span><span class="p">)</span>
+<span class="n">mc</span><span class="o">.</span><span class="n">z</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="n">mc</span><span class="o">.</span><span class="n">r</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">r_cmd</span><span class="p">)</span>
+<span class="bp">self</span><span class="o">.</span><span class="n">pub</span><span class="o">.</span><span class="n">publish</span><span class="p">(</span><span class="n">mc</span><span class="p">)</span></code></pre>
+        </figure>
+        <a class="auv-commit" href="https://github.com/ayanahmadd/AUVC_stuff/commit/293e71bcabaa9e42f36dddc7ea2d0dd9947542a7" target="_blank" rel="noopener noreferrer">My contribution: commit 293e71b ↗</a>
+      </section>
+      <section class="auv-example">
+        <h5>Pressure-to-depth conversion</h5>
+        <p>Record the first pressure sample as the baseline, then estimate depth from the pressure difference using water density and gravity. Publish the depth reading for the feedback controller, rather than feeding it raw pressure.</p>
+        <figure class="auv-code">
+          <figcaption><span>PressureToDepth.py <span class="auv-lines">· L26–38</span></span><a href="https://github.com/ayanahmadd/AUVC_stuff/blob/c17612ba2b287d585f75a3d4a1c7a9ab53b823ce/bluerov2_node/bluerov2_node/PressureToDepth.py#L26-L38" target="_blank" rel="noopener noreferrer">View source ↗</a></figcaption>
+          <pre tabindex="0" aria-label="Pressure-to-depth conversion Python code"><code><span class="k">def</span><span class="w"> </span><span class="nf">convert_to_depth</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">msg</span><span class="p">,</span> <span class="n">base_density</span><span class="o">=</span><span class="mf">1000.0</span><span class="p">,</span> <span class="n">gravity</span><span class="o">=</span><span class="mf">9.8</span><span class="p">):</span>
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">base_pressure</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">base_pressure</span> <span class="o">=</span> <span class="n">msg</span><span class="o">.</span><span class="n">fluid_pressure</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">get_logger</span><span class="p">()</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Baseline pressure set: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">base_pressure</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> Pa"</span><span class="p">)</span>
+
+    <span class="n">depth_meters</span> <span class="o">=</span> <span class="p">(</span><span class="n">msg</span><span class="o">.</span><span class="n">fluid_pressure</span> <span class="o">-</span> <span class="bp">self</span><span class="o">.</span><span class="n">base_pressure</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">gravity</span> <span class="o">*</span> <span class="n">base_density</span><span class="p">)</span>
+    <span class="n">depth_meters</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">depth_meters</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+
+    <span class="bp">self</span><span class="o">.</span><span class="n">get_logger</span><span class="p">()</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Depth reading: </span><span class="si">{</span><span class="n">depth_meters</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> meters"</span><span class="p">)</span>
+
+    <span class="n">depth_msg</span> <span class="o">=</span> <span class="n">Float64</span><span class="p">()</span>
+    <span class="n">depth_msg</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">depth_meters</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">pub</span><span class="o">.</span><span class="n">publish</span><span class="p">(</span><span class="n">depth_msg</span><span class="p">)</span></code></pre>
+        </figure>
+        <a class="auv-commit" href="https://github.com/ayanahmadd/AUVC_stuff/commit/b45c988fa56a1be7ec483133a459164de593ece9" target="_blank" rel="noopener noreferrer">My contribution: commit b45c988 ↗</a>
+      </section>
+        <a class="button outline small auv-repo" href="https://github.com/ayanahmadd/AUVC_stuff" target="_blank" rel="noopener noreferrer">View full AUV repository ↗</a>
+      </section><div class="chips"><span>Python</span><span>ROS 2</span><span>ArduSub</span><span>PID</span><span>YOLO</span></div></div>
       </article>
       <article class="study" id="calsol">
         <div class="study-sidebar"><div class="project-meta">CalSol · 2026–present</div><h3>Electrical &amp; embedded systems</h3><p>Hardware-software integration on a student solar-car team.</p></div>
