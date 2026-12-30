@@ -186,7 +186,8 @@ body{background:var(--paper)}
 .gallery-visual{aspect-ratio:16/10;background:#e7e8e4;overflow:hidden;position:relative;border-radius:3px}
 .gallery-visual>img{width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
 .gallery-project:hover .gallery-visual>img{transform:scale(1.025)}
-.gallery-visual.bwsi-thumb>img{object-fit:cover;object-position:center 48%}
+.gallery-visual.bwsi-thumb>img{object-fit:cover;object-position:center 56%;filter:brightness(1.06) contrast(1.03) saturate(.94)}
+.bwsi-robot-evidence img{max-height:560px;object-fit:contain;background:#eae8e2}
 .gallery-photo-note{position:absolute;left:0;right:0;bottom:0;background:rgba(18,37,49,.82);color:#f2f5f5;padding:7px 10px;font-size:10px;line-height:1.3}
 .gallery-caption{padding:12px 0 0}
 .gallery-meta{font-size:11px;text-transform:uppercase;letter-spacing:.075em;font-weight:650;color:#626c72;margin-bottom:5px}
@@ -280,7 +281,7 @@ body{background:var(--paper)}
       </a>
       
       <a class="gallery-project" href="#bwsi">
-        <div class="gallery-visual bwsi-thumb"><img src="portfolio-bwsi-pool-poster.jpg" alt="Two underwater robots maneuvering in a pool" loading="lazy" decoding="async"><span class="gallery-photo-note">Autonomous pool testing</span></div>
+        <div class="gallery-visual bwsi-thumb"><img src="portfolio-bwsi-robot.jpeg" alt="Ayan’s photograph of the BlueROV2 underwater vehicle with blue flotation modules, transparent electronics housing and front-mounted fiducial tags" loading="lazy" decoding="async"></div>
         <div class="gallery-caption"><div class="gallery-meta">Autonomy · Summer 2025</div><div class="gallery-title-row"><h3>MIT Beaver Works AUV</h3><span aria-hidden="true" class="gallery-arrow">↗</span></div><p>ROS 2 perception and control, with autonomous pool testing.</p></div>
       </a>
       
@@ -378,6 +379,7 @@ body{background:var(--paper)}
       <article class="study" id="bwsi">
         <div class="study-sidebar"><div class="project-meta">MIT Beaver Works Summer Institute · 2025</div><h3>Autonomous underwater vehicle</h3><p>A team-based robotics challenge.</p></div>
         <div class="study-content"><h4>My role</h4><p>I contributed ROS 2 perception and control software for a BlueROV2 running ArduSub, including AprilTag pose estimation, PID lane following, pressure-to-depth conversion, depth control, and tag-based mission logic. I worked with the team to integrate perception, motion control, and navigation on physical hardware.</p><h4>Outcome</h4><p>Our team tested and iterated on the underwater vehicle and placed third in the final AUV challenge.</p>
+      <figure class="evidence bwsi-robot-evidence"><a href="portfolio-bwsi-robot.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open original photograph of the BlueROV2 at full size"><img src="portfolio-bwsi-robot.jpeg" alt="Original photograph of the BlueROV2 with blue flotation modules, transparent electronics housing, mounted tags and yellow tether" loading="lazy" decoding="async"></a><figcaption>Our BlueROV2 at MIT Beaver Works, photographed by me.</figcaption></figure>
       <figure class="video-evidence"><video controls playsinline muted preload="none" poster="portfolio-bwsi-pool-poster.jpg" aria-label="Autonomous underwater vehicles maneuvering during pool testing"><source src="portfolio-bwsi-pool-test.mp4" type="video/mp4">Your browser does not support video. <a href="portfolio-bwsi-pool-test.mp4">View the pool test recording.</a></video><figcaption>Autonomous underwater vehicle testing during MIT Beaver Works Summer Institute, 2025. Team testing footage · 12 seconds.</figcaption></figure>
       <section id="auv-code" class="auv-code-section" aria-labelledby="auv-code-heading">
         <h4 id="auv-code-heading">Selected code contributions</h4>
